@@ -154,9 +154,7 @@ footer {
   font-size: 14px;
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
+
 
 @media (max-width: 600px) {
   header h1 {
