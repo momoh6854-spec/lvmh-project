@@ -1,5 +1,6 @@
 # getting the points for LVMH creation
-what we can use on this project
+
+what we can use on this project:
 
 
 
